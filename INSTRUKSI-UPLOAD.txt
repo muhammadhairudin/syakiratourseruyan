@@ -1,0 +1,49 @@
+═══════════════════════════════════════════════════════════════
+  CARA UPLOAD KE GITHUB - SYAKIRA TOUR
+═══════════════════════════════════════════════════════════════
+
+✅ Git sudah terinstall! Repository sudah diinisialisasi.
+
+LANGKAH SELANJUTNYA:
+
+1. BUKA TERMINAL BARU (PowerShell atau CMD)
+   - Tutup terminal ini
+   - Buka terminal baru di folder D:\umroh13
+
+2. JALANKAN PERINTAH BERIKUT:
+
+   git config --global user.name "Muhammad Hairudin"
+   git config --global user.email "your-email@example.com"
+   
+   git add .
+   git commit -m "Initial commit: Syakira Tour Landing Page"
+   git branch -M main
+   git remote add origin https://github.com/muhammadhairudin/syakiratourseruyan.git
+   git push -u origin main
+
+3. SAAT DIMINTA USERNAME & PASSWORD:
+   - Username: muhammadhairudin
+   - Password: Gunakan Personal Access Token (BUKAN password GitHub)
+   
+4. BUAT PERSONAL ACCESS TOKEN (jika belum punya):
+   - Buka: https://github.com/settings/tokens
+   - Klik "Generate new token" > "Generate new token (classic)"
+   - Beri nama: "Syakira Tour Upload"
+   - Pilih scope: ✅ repo (centang semua)
+   - Klik "Generate token"
+   - SALIN TOKEN (hanya muncul sekali!)
+   - Gunakan token sebagai password
+
+═══════════════════════════════════════════════════════════════
+
+ATAU GUNAKAN CARA MUDAH:
+
+1. Download GitHub Desktop: https://desktop.github.com/
+2. Install dan login
+3. File > Add Local Repository
+4. Pilih folder: D:\umroh13
+5. Publish repository
+6. Selesai!
+
+═══════════════════════════════════════════════════════════════
+
